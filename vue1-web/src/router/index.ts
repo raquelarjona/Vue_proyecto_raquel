@@ -33,6 +33,10 @@ export const router = createRouter({
             component: () => import("../paginae/respuesta/respuesta.vue")
         },
         {
+            path: "/canvas",
+            component: () => import("../paginae/canvas/Canvas.vue")
+        },
+        {
             path: "/:pathMatch(.*)*",
             redirect: "/"
         }

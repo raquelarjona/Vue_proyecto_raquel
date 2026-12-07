@@ -20,6 +20,10 @@ import Button from '@/components/ui/button/Button.vue';
     </p>
 
     <div class="scale-z-10">
+         <Button variant="domus" class="mr-2">
+            <RouterLink to="/canvas">Canvas</RouterLink>
+        </Button>
+
         <Button variant="domus" class="mr-2">
             <RouterLink to="/respuesta">Si o No</RouterLink>
         </Button>
